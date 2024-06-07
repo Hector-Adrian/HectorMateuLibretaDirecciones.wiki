@@ -61,19 +61,23 @@ D.1) Evidencia 1:
 Leer entradas del archivo seguidas de Mostrar listado. El archivo datos debe contener un mínimo de 2 direcciones. Incluir captura de pantalla de salida y también mostrar el contenido correspondiente del archivo de datos
 
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/8e1df9d0-2111-4669-86fa-8aa637907c82)
+
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/963124e5-76f3-4ef6-aa63-4356d26961ed)
+
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/ad98ceb5-41ef-431a-bc1f-7494e300f43f)
 
 D.2) Evidencia 2:
 Inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola
 
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/42bd7d47-ee10-4af6-9683-b35b7d91c455)
+
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/9d155ee6-9f78-4122-a8c7-b399ce3eb75c)
 
 
 D.3) Evidencia 3:
 Inmediatamente después de D.2 hacer una eliminación de una entrada seguida de un mostrar listado
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/55036bce-a4a5-449f-ad29-5f71645cdad1)
+
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/72b8fc2a-18e8-49b7-ac7c-9a5891f817ef)
 
 
@@ -81,5 +85,6 @@ D.4) Evidencia 4:
 Inmediatamente siguiendo D.3 hago una búsqueda usando una entrada que debería recuperar al menos una entrada. Ahora haga una búsqueda usando una entrada que no debería recuperar ninguna entrada. Coloque capturas de pantalla de cada hallazgo aquí.
 
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/e3ff73b6-1f2b-4852-ab0f-e79960c6595e)
+
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/ab693d5c-d082-4d38-a664-b3652442dbd8)
 
