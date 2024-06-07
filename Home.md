@@ -74,10 +74,12 @@ Inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de 
 D.3) Evidencia 3:
 Inmediatamente después de D.2 hacer una eliminación de una entrada seguida de un mostrar listado
 ![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/55036bce-a4a5-449f-ad29-5f71645cdad1)
-
+![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/72b8fc2a-18e8-49b7-ac7c-9a5891f817ef)
 
 
 D.4) Evidencia 4:
 Inmediatamente siguiendo D.3 hago una búsqueda usando una entrada que debería recuperar al menos una entrada. Ahora haga una búsqueda usando una entrada que no debería recuperar ninguna entrada. Coloque capturas de pantalla de cada hallazgo aquí.
 
-image image
+![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/e3ff73b6-1f2b-4852-ab0f-e79960c6595e)
+![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/ab693d5c-d082-4d38-a664-b3652442dbd8)
+
