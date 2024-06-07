@@ -37,3 +37,40 @@ Este programa tiene las siguientes operaciones disponibles para el usuario:
 * Buscar registros: Ingresar un apellido o el comienzo, muestra al usuario los contactos que encuentre con ese fragmento del apellido.
 * Eliminar un registro: Mediante la busqueda por apellido, se puede eliminar por completo.
 * Mostrar todos los registros: Muestra todos los registros actuales del directorio.
+
+
+***
+# URL del documento
+Usted ya esta aquí pero la url es https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/wiki/Home/_edit
+
+
+***
+# Diseño UML de las clases
+![Clase UML](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/93aa65e5-ff46-4530-b78e-39193ec1ba8b)
+
+
+***
+
+# Capturas de Pantalla del sistema
+Opciones principales del menú:
+![image](https://github.com/Hector-Adrian/HectorMateuLibretaDirecciones/assets/163967287/be200597-170f-405f-a40a-279969b06b9e)
+(Hay unos simbolos que no cargan, pero al ser decorativos no importa mucho)
+D.1) Evidencia 1:
+Leer entradas del archivo seguidas de Mostrar listado. El archivo datos debe contener un mínimo de 2 direcciones. Incluir captura de pantalla de salida y también mostrar el contenido correspondiente del archivo de datos
+
+image image image
+
+D.2) Evidencia 2:
+Inmediatamente después de D.1, agregue un nuevo objeto AddressEntry seguido de un mostrar el resultado de un nuevo listado en consola
+
+image image
+
+D.3) Evidencia 3:
+Inmediatamente después de D.2 hacer una eliminación de una entrada seguida de un mostrar listado
+
+image image
+
+D.4) Evidencia 4:
+Inmediatamente siguiendo D.3 hago una búsqueda usando una entrada que debería recuperar al menos una entrada. Ahora haga una búsqueda usando una entrada que no debería recuperar ninguna entrada. Coloque capturas de pantalla de cada hallazgo aquí.
+
+image image
