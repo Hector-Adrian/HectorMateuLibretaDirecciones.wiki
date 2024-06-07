@@ -1,10 +1,10 @@
-#Descripción
+# Descripción
 Este es un programa simple que permite utilizar una libreta de direcciones  (o contactos). Este permite que los usuarios puedan agregar datos desde consola o cargar desde un archivo de texto plano, también permite buscar y encontrar contactos, eliminarlos y mostrar todas las entradas actuales. Este proyecto se desarrolló tanto en inglés como español para que cualquiera tenga comodidad de usarlo.
 
 
 ***
 
-# El proyecto está dividido en 3 paquetes y 7 clases, además de 3 paquetes de prueba
+## El proyecto está dividido en 3 paquetes y 7 clases, además de 3 paquetes de prueba
 
 ## Package address
 Compuesto de:
